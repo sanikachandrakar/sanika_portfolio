@@ -9,9 +9,9 @@ const Ticker = () => {
     'Sales Closing',
     'Instagram Growth',
     'Funnel Building',
-    '3.5+ Years Experience',
-    '115K+ Profile Views',
-    '170+ Leads · Single Reel'
+    '4+ Years Experience',
+    '2M+ Profile Views',
+    '1100+ Leads · Single Post'
   ];
 
   return (

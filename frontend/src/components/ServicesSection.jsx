@@ -50,7 +50,7 @@ const ServicesSection = ({ serviceType }) => {
                 />
               </div>
               <div className="absolute -bottom-6 -right-6 bg-accent text-background p-6 rounded-lg shadow-xl">
-                <div className="font-display text-4xl font-bold">170+</div>
+                <div className="font-display text-4xl font-bold">1100+</div>
                 <div className="text-sm font-medium">Leads · Single Post</div>
               </div>
             </div>

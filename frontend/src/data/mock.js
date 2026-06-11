@@ -14,10 +14,10 @@ export const portfolioData = {
   },
 
   stats: {
-    experience: "3.5+",
-    profileViews: "255000+",
-    leadsFromReel: "200+",
-    viewsIn30Days: "11800+",
+    experience: "4+",
+    profileViews: "2000000+",
+    leadsFromReel: "1100+",
+    viewsIn30Days: "1M+",
     contentChallenge: "100",
     revenue: "Lakhs"
   },
@@ -132,34 +132,18 @@ export const portfolioData = {
   testimonials: [
     {
       id: 1,
-      name: "Rajesh Mehta",
-      role: "Real Estate Developer",
-      company: "Mehta Properties",
-      content: "Sanika transformed how we attract buyers. Her Instagram strategy brought us 40+ qualified leads in the first month alone. Closed 3 deals directly from her content funnels.",
+      name: "Niraj Bharekar",
+      role: "Founder",
+      company: "Clovellea",
+      content: "Working with Sanika has been one of the best decisions for Clovellea. She took ownership of our business strategy, performance marketing, and sales growth while continuously improving our website's look and feel. Her strategic approach, attention to detail, and focus on results have contributed significantly to improving our customer experience and overall business performance.",
       rating: 5
     },
     {
       id: 2,
-      name: "Priya Sharma",
-      role: "Business Coach",
-      company: "Thrive Coaching",
-      content: "Before Sanika, I was posting randomly with zero results. She built my entire sales funnel and personal brand. Now I get 5-10 discovery calls every week from Instagram.",
-      rating: 5
-    },
-    {
-      id: 3,
-      name: "Amit Verma",
-      role: "Property Consultant",
-      company: "Verma Realty",
-      content: "The ROI is insane. Sanika's closing framework helped me convert 60% more prospects. Her DM automation alone saves me 10+ hours weekly.",
-      rating: 5
-    },
-    {
-      id: 4,
-      name: "Neha Kapoor",
-      role: "Social Media Consultant",
-      company: "Digital Bloom",
-      content: "Sanika doesn't just give generic advice. She gave me exact scripts, hooks, and a complete funnel that I implemented immediately. Results came within 2 weeks.",
+      name: "Richa Verma",
+      role: "Makeup Artist",
+      company: "Richa Verma Makeup Studio",
+      content: "I had the passion to become a makeup artist, but Sanika helped turn that vision into a real brand. From designing my logo and creating my brand identity to building my Instagram account from scratch, she handled every aspect with immense thought and creativity. She helped me build credibility online, attract the right audience, and generate genuine client bookings through Instagram. I truly believe her efforts laid the foundation for my business and continue to contribute to its growth.",
       rating: 5
     }
   ],
@@ -255,7 +239,7 @@ export const portfolioData = {
 
   aboutMe: {
     headline: "I don\u2019t sell content. I build brands that make people feel something.",
-    image: "/images/sanika-1.jpeg",
+    image: "/images/sanika-about.jpeg",
     bio: [
       "I\u2019m Sanika Chandrakar, a brand strategist, content creator, and social media specialist based in Chhattisgarh.",
       "I started building in public before I knew what that meant after dropping my BTech. A 100-day daily Instagram Reel challenge, documented openly, built me a community of 1000+ founders and creators\u2014not through ads, not through tricks, but through consistency and honesty. That challenge ended on April 9th, my birthday\u2014exactly as I\u2019d planned from Day 1.",

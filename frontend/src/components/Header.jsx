@@ -41,6 +41,13 @@ const Header = () => {
         <div className="hidden md:flex items-center gap-8">
           <Link 
             to="/" 
+            onClick={(e) => {
+              if (location.pathname === '/') {
+                e.preventDefault();
+              }
+              window.scrollTo({ top: 0, behavior: 'smooth' });
+            }}
+            data-testid="nav-home-desktop"
             className={`gold-underline text-sm font-medium ${
               isActive('/') ? 'text-accent' : 'text-foreground hover:text-accent'
             }`}
@@ -85,7 +92,14 @@ const Header = () => {
           <div className="container mx-auto px-6 py-4 flex flex-col gap-4">
             <Link 
               to="/" 
-              onClick={() => setIsMenuOpen(false)}
+              onClick={(e) => {
+                if (location.pathname === '/') {
+                  e.preventDefault();
+                }
+                setIsMenuOpen(false);
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+              }}
+              data-testid="nav-home-mobile"
               className={`text-sm font-medium ${
                 isActive('/') ? 'text-accent' : 'text-foreground'
               }`}

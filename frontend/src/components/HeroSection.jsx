@@ -7,7 +7,7 @@ const HeroSection = ({ serviceType, setServiceType }) => {
 
   const content = {
     realEstate: {
-      headline: "I Help You Sell More. Faster.",
+      headline: "I Can Help You Sell More. Faster.",
       subline: "Lead Generation · Personal Branding · Sales Closing for Real Estate",
       body: "Real estate owners: I generate qualified leads through organic social media, build your personal brand online, and close prospects on calls so you can focus on properties, not pipelines.",
       badge: "● Available for Real Estate Projects",
